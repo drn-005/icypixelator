@@ -50,9 +50,9 @@ call :typewriter "CUSTOM TEXT 9"
 start /wait notepad.exe "%NOTE_NAME%"
 
 del /f /q "%NOTE_NAME%"
-REM up to here can be deleted for noteless.
+REM ...up to here can be deleted for noteless.
 start "" "%USERPROFILE%\Desktop\FolderName\boomroll.exe"
-REM make sure this matches!
+REM this part is optional to make it instantly open once the notepad file is closed. make sure this matches!
 exit
 
 :typewriter
